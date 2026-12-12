@@ -1,0 +1,10 @@
+# Appendix S6A, validation-selected gamma for each risk mask.
+R-PROD: 0.30
+R-W: 0.40
+R-A: 0.40
+R-C: 0.20
+R-WA: 0.40
+R-ADD: 0.20
+R-SHUF: 0.20
+R-UNI: 0.20
+R-MAX: 0.10

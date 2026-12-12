@@ -1,0 +1,6 @@
+extends: privacy.yaml
+dataset: ou-mvlp
+epochs: 120
+milestones: [60, 90]
+identities_per_batch: 32
+observations_per_identity: 4

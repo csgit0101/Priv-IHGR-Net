@@ -1,0 +1,26 @@
+seed: 42
+variant: full
+encoder_width: 32
+risk: R-PROD
+gamma: 0.30
+noise_scale: 0.05
+permutation_seed: 101
+template_dim: 256
+blocks: 8
+bits: 4
+margin: 0.20
+sparse_weight: 0.50
+san_weight: 0.10
+unlink_weight: 0.05
+unlink_margin: 0.10
+inversion_weight: -0.02
+epochs: 80
+milestones: [40, 60]
+eval_interval: 5
+warmup_epochs: 5
+learning_rate: 0.0001
+weight_decay: 0.0005
+identities_per_batch: 16
+observations_per_identity: 8
+eval_batch_size: 32
+workers: 4
